@@ -1,0 +1,37 @@
+{
+  "name": "eaapulse-mcp",
+  "mcpName": "io.github.karimdjermoun-svg/eaapulse-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency stdio MCP server for automated WCAG 2.2 AA & EU EAA technical pre-audits and Accessibility Statement outlines via EAAPulse.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "eaapulse-mcp": "./src/index.mjs"
+  },
+  "files": [
+    "src/index.mjs",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "wcag",
+    "eaa",
+    "accessibility",
+    "a11y",
+    "eaapulse"
+  ],
+  "homepage": "https://eaapulse.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/karimdjermoun-svg/eaapulse-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/karimdjermoun-svg/eaapulse-mcp/issues"
+  }
+}
