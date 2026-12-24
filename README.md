@@ -1,5 +1,12 @@
 # eaapulse-mcp
 
+<!-- live-badge-marketplace-mesh -->
+[![EAAPulse Live Trust Badge](https://eaapulse.com/badge/eaapulse.com.svg)](https://eaapulse.com/badges) [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-EAAPulse%20WCAG%2FEAA%20Action-2088FF?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/eaapulse-wcag-2-2-eaa-pre-audit)
+
+> **Embed your own live badge:** [Generate a free SVG trust badge at eaapulse.com/badges](https://eaapulse.com/badges) · **CI/CD Gate:** [Install from GitHub Marketplace](https://github.com/marketplace/actions/eaapulse-wcag-2-2-eaa-pre-audit)
+<!-- /live-badge-marketplace-mesh -->
+
+
 Zero-dependency MIT Model Context Protocol (MCP) server for automated **WCAG 2.2 AA & EU EAA** technical pre-audits and Annex V Accessibility Statement outlines.
 
 > **Compliance Notice:** Automated technical pre-audit and starter outline only — **NOT legal certification** and NOT an overlay widget.
