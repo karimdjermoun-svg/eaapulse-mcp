@@ -1,5 +1,7 @@
 # eaapulse-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-karimdjermoun-svg-eaapulse-mcp-a80684bd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-karimdjermoun-svg-eaapulse-mcp-a80684bd)
+
 <!-- live-badge-marketplace-mesh -->
 [![EAAPulse Live Trust Badge](https://eaapulse.com/badge/eaapulse.com.svg)](https://eaapulse.com/badges) [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-EAAPulse%20WCAG%2FEAA%20Action-2088FF?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/eaapulse-wcag-2-2-eaa-pre-audit)
 
